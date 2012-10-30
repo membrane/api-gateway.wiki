@@ -20,4 +20,4 @@ The following configuration shows how a service proxy can be configured to do th
 		<target host="192.168.2.102" port="8030" />
 	</serviceProxy>
 
-We will incorporate the rewriting into the ReverseProxyingInterceptor. So in the future you do not need the regExReplacer to proxy WebDAV. See https://github.com/membrane/service-proxy/issues/9
+We will incorporate the rewriting into the [ReverseProxyingInterceptor](https://github.com/membrane/service-proxy/blob/master/core/src/main/java/com/predic8/membrane/core/interceptor/rewrite/ReverseProxyingInterceptor.java). So in the future you do not need the regExReplacer to proxy WebDAV. See https://github.com/membrane/service-proxy/issues/9
