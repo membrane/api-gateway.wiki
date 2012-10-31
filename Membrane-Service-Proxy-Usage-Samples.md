@@ -6,9 +6,9 @@ At this page we want to collect some sample configurations for the usage of Memb
 
 By installing a Membrane Service Proxy in the DMZ you can route HTTP traffic from the Internet to internal servers.
 
-<serviceProxy port="80" host="external.host.name">
-    <target host="host.in.internal.network" port="8080" />
-</serviceProxy>
+    <serviceProxy port="80" host="external.host.name">
+        <target host="host.in.internal.network" port="8080" />
+    </serviceProxy>
 
 You can use SSL, BasicAuthentication, Text Message tokens (SMS Tokens), XML protecting and more to secure the routing into your internal network. Membrane Service Proxy works as Application Level Gateway for HTTP and can be used as a part of a firewall setup.
 
