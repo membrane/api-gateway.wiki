@@ -3,7 +3,7 @@
 A: Membrane Service Proxy was renamed several times. Membrane ESB and Membrane Router are old names for the same project. The documentation and Web page will be updated to Membrane Service Proxy in the next couple of weeks.
 
 
-**Q: Can *Membrane Service Proxy* host more than one Service Proxy?
+**Q: Can *Membrane Service Proxy* host more than one Service Proxy?**
 
 A: Yes. You can configure as many proxies as you want. In some installations there hundreds of service proxies.
 
