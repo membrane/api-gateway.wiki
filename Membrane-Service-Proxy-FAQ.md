@@ -8,12 +8,12 @@ A: Membrane Service Proxy was renamed several times. Membrane ESB and Membrane R
 A: Yes. You can configure as many proxies as you want. In some installations there hundreds of service proxies.
 
 
-**Q: How are Service Proxies selected for incoming Requests?**
+**Q: How is a Service Proxy selected for an incoming Request?**
 
 A: Starting at the top of the proxies configuration each service is matched against a request. The first service proxy that matches the request wins.
 
 
-**Q: Based on what criteria are Services Proxies matched against incoming Requests?
+**Q: Based on what criteria are Services Proxies matched against incoming Requests?**
 
 A: The selection can be based on:
 
@@ -23,7 +23,7 @@ A: The selection can be based on:
 * Hostname (from the HTTP header field hostname)
 * IP address
 
-All of the criteria have to match the request. If one criteria does not match Membrane will look for the next service proxy definition.
+All of the criteria have to match the request. If one criteria does not match Membrane will look for the next service proxy definition. If there is no match an error message will be returned.
 
 
 
