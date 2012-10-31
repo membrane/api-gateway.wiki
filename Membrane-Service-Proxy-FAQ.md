@@ -8,17 +8,17 @@ A: Membrane Service Proxy was renamed several times. Membrane ESB and Membrane R
 A: 
 
 
-**Q: Can one *<serviceProxy>* proxy more then one Service?**
+**Q: Can one *&lt;serviceProxy&gt;* proxy more then one Service?**
 
 A: Yes.
 
 
-**Q: Should I use one *<serviceProxy>* for one Service? **
+**Q: Should I use one *&lt;serviceProxy&gt;* for one Service? **
 
 A: 
 
 
-**Q: Should I use one *<soapProxy>* for one Web Service? **
+**Q: Should I use one *&lt;soapProxy>* for one Web Service? **
 
 A: Yes. Because you can specify one WSDL for a *<soapProxy>*.
 
