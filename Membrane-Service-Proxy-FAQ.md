@@ -41,15 +41,15 @@ For example you can have a lot of REST resources and subresources at one host. A
 
 **Q: Should I use one *&lt;soapProxy>* for one Web Service? **
 
-A: Yes. Because you can specify one WSDL for a *&lt;soapProxy>*.
+A: Yes. Because you can specify only one WSDL for a *&lt;soapProxy>*.
 
 
 
 **Q: What is a virtual Service?**
 
-A: A virtual service is a proxy for a real service. A client of a virtual service can not tell the difference to the real service. You can setup virtual services using the *<serviceProxy>* and *<soapProxy>* configuration elements.
+A: A virtual service is a proxy for a real service. A client of a virtual service can not tell the difference to the real service. You can setup virtual services using the *&lt;serviceProxy>* and *&lt;soapProxy>* configuration elements.
 
-**Q: What benefits does a Virtual Service provide? **
+**Q: What benefits does a Virtual Service provide?**
 
 A: See the list below
 
