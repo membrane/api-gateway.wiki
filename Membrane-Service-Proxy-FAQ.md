@@ -27,14 +27,16 @@ All of the criteria have to match the request. If one criteria does not match Me
 
 
 
-**Q: Can one *&lt;serviceProxy&gt;* proxy more then one Service?**
+**Q: Can one *&lt;serviceProxy&gt;* route Requests to more then one Service?**
 
 A: Yes.
 
 
 **Q: Should I use one *&lt;serviceProxy&gt;* for one Service? **
 
-A: 
+A: You can have one *&lt;serviceProxy&gt;* for one real service or you can have one *&lt;serviceProxy&gt;* for multiple real services. 
+
+For example you can have a lot of REST resources and subresources at one host. All of those resources can be made available with just one *&lt;serviceProxy&gt;*.
 
 
 **Q: Should I use one *&lt;soapProxy>* for one Web Service? **
