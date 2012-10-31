@@ -3,6 +3,32 @@
 A: Membrane Service Proxy was renamed several times. Membrane ESB and Membrane Router are old names for the same project. The documentation and Web page will be updated to Membrane Service Proxy in the next couple of weeks.
 
 
+**Q: Can I 
+
+**A: **
+
+
+**Q: Can one *<serviceProxy>* proxy more then one Service?**
+
+**A: Yes.**
+
+
+**Q: Should I use one *<serviceProxy>* for one Service? **
+
+**A: **
+
+
+**Q: Should I use one *<soapProxy>* for one Web Service? **
+
+**A: Yes. Because you can specify one WSDL for a *<soapProxy>*.**
+
+
+
+**Q: What is a virtual Service?**
+
+**A: A virtual service is a proxy for a real service. A client of a virtual service can not tell the difference to the real service. You can setup virtual services using the *<serviceProxy>* and *<soapProxy>* configuration elements.**
+
+
 **Q: Does Membrane support WebDAV**
 
 A: Yes. 
