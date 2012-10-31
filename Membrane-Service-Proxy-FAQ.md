@@ -3,9 +3,28 @@
 A: Membrane Service Proxy was renamed several times. Membrane ESB and Membrane Router are old names for the same project. The documentation and Web page will be updated to Membrane Service Proxy in the next couple of weeks.
 
 
-**Q: Can I 
+**Q: Can *Membrane Service Proxy* host more than one Service Proxy?
 
-A: 
+A: Yes. You can configure as many proxies as you want. In some installations there hundreds of service proxies.
+
+
+**Q: How are Service Proxies selected for incoming Requests?**
+
+A: Starting at the top of the proxies configuration each service is matched against a request. The first service proxy that matches the request wins.
+
+
+**Q: Based on what criteria are Services Proxies matched against incoming Requests?
+
+A: The selection can be based on:
+
+* HTTP Method 
+* Request URI
+* Portnumber
+* Hostname (from the HTTP header field hostname)
+* IP address
+
+All of the criteria have to match the request. If one criteria does not match Membrane will look for the next service proxy definition.
+
 
 
 **Q: Can one *&lt;serviceProxy&gt;* proxy more then one Service?**
@@ -20,7 +39,7 @@ A:
 
 **Q: Should I use one *&lt;soapProxy>* for one Web Service? **
 
-A: Yes. Because you can specify one WSDL for a *<soapProxy>*.
+A: Yes. Because you can specify one WSDL for a *&lt;soapProxy>*.
 
 
 
