@@ -63,3 +63,9 @@ A: See the list below
 **Q: Does Membrane support WebDAV**
 
 A: Yes. 
+
+## Optimisation
+
+Q: What time should I use for the Connection Timeout in the HttpClient?
+
+A: A values a bit smaller than the value of the target servers.
