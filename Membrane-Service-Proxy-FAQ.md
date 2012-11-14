@@ -75,3 +75,7 @@ A: A values a bit smaller than the value of the target servers.
 Q: I see a log of "connection to server XXXX closed before ..." after I changed the loglevel to DEBUG
 
 A: Normal keep alive ...
+
+Q: I see a log of "client connection closed before ..." after I changed the loglevel to DEBUG
+
+A: Normal keep alive ...
