@@ -69,3 +69,9 @@ A: Yes.
 Q: What time should I use for the Connection Timeout in the HttpClient?
 
 A: A values a bit smaller than the value of the target servers.
+
+## Errors and Exceptions ##
+
+Q: I see a log of "connection to server XXXX closed before ..." after I changed the loglevel to DEBUG
+
+A: Normal keep alive ...
