@@ -79,3 +79,7 @@ A: Normal keep alive ...
 Q: I see a log of "client connection closed before ..." after I changed the loglevel to DEBUG
 
 A: Normal keep alive ...
+
+**Q: How do I set an HTTP Header**
+
+A:
