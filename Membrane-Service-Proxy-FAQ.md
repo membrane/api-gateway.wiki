@@ -32,7 +32,7 @@ All of the criteria have to match the request. If one criteria does not match Me
 A: Yes.
 
 
-**Q: Should I use one *&lt;serviceProxy&gt;* for one Service? **
+**Q: Should I use one *&lt;serviceProxy&gt;* for one Service?**
 
 A: You can have one *&lt;serviceProxy&gt;* for one real service or you can have one *&lt;serviceProxy&gt;* for multiple real services. 
 
@@ -83,3 +83,15 @@ A: Normal keep alive ...
 **Q: How do I set an HTTP Header**
 
 A:
+
+**Q: How to use Cross-origin Resource Sharing**
+
+A: You can set the Access-Control-Allow-Origin HTTP header in a service proxy configuration.
+
+**Q: I got ... sending an AJAX Request from my mobile App.**
+
+A:
+
+**Q: What is the Same Origin Policy?**
+
+A: A JavaScript served from serverAcan not a communicate with a service hosted on server B. This limitation can be mitijated by ross-origin resource sharing.
