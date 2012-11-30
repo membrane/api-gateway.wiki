@@ -90,7 +90,6 @@ A: You can set the Access-Control-Allow-Origin HTTP header in a service proxy co
 
     <request>
       <groovy>
-        exc.request.header.setAuthorization("user","password")
       </groovy>
     </request>
 
