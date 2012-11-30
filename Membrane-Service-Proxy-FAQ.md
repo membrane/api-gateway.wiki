@@ -74,7 +74,7 @@ A: A values a bit smaller than the value of the target servers.
 
 **Q: I see a log of "connection to server XXXX closed before ..." after I changed the loglevel to DEBUG**
 
-A: Normal keep alive ...
+A: This is normal keep alive behaviour. After the response is returned to the client the connection is kept open to serve a future request the server or client can close the connection which causes an exception on the other side.
 
 **Q: I see a log of "client connection closed before ..." after I changed the loglevel to DEBUG**
 
