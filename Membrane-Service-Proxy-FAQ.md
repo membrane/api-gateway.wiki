@@ -87,6 +87,10 @@ A:
 **Q: How to use Cross-origin Resource Sharing**
 
 A: You can set the Access-Control-Allow-Origin HTTP header in a service proxy configuration.
+    <response>
+      <groovy>
+      </groovy>
+    </response>
 
 **Q: I got ... sending an AJAX Request from my mobile App.**
 
