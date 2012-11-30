@@ -39,7 +39,7 @@ A: You can have one *&lt;serviceProxy&gt;* for one real service or you can have 
 For example you can have a lot of REST resources and subresources at one host. All of those resources can be made available with just one *&lt;serviceProxy&gt;*.
 
 
-**Q: Should I use one *&lt;soapProxy>* for one Web Service? **
+**Q: Should I use one *&lt;soapProxy>* for one Web Service?**
 
 A: Yes. Because you can specify only one WSDL for a *&lt;soapProxy>*.
 
@@ -66,17 +66,17 @@ A: Yes.
 
 ## Optimisation
 
-Q: What time should I use for the Connection Timeout in the HttpClient?
+**Q: What time should I use for the Connection Timeout in the HttpClient?**
 
 A: A values a bit smaller than the value of the target servers.
 
 ## Errors and Exceptions ##
 
-Q: I see a log of "connection to server XXXX closed before ..." after I changed the loglevel to DEBUG
+**Q: I see a log of "connection to server XXXX closed before ..." after I changed the loglevel to DEBUG**
 
 A: Normal keep alive ...
 
-Q: I see a log of "client connection closed before ..." after I changed the loglevel to DEBUG
+**Q: I see a log of "client connection closed before ..." after I changed the loglevel to DEBUG**
 
 A: Normal keep alive ...
 
