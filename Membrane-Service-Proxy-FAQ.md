@@ -100,3 +100,12 @@ A:
 **Q: What is the Same Origin Policy?**
 
 A: A JavaScript served from serverAcan not a communicate with a service hosted on server B. This limitation can be mitijated by ross-origin resource sharing.
+
+**Q: Why doesn't Membrane show a request in the Web.Admin.Console after loading an URL?**
+
+A: It is possible that your browser has already cached the ressource.
+Try reloading the ressource using the following shortcuts:
+* Safari: ALT + click reload or CMD + SHIFT + R while using a mac
+* Firefox: SHIFT + click reload
+* Chrome: SHIFT + F5 or CONTROL + F5
+* IE: CONTROL + F5
