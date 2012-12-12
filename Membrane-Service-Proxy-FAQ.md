@@ -82,7 +82,21 @@ A: Normal keep alive ...
 
 **Q: How do I set an HTTP Header**
 
-A:
+A: You can use a small Groovy script to set HTTP headers:
+
+    <serviceProxy port="2000"> 
+      <request> 
+        <groovy> 
+          exc.response.header.addHeader("MyCustomRequestHeader","my value" ) 
+        </groovy> 
+      </request> 
+      <response> 
+        <groovy> 
+          exc.response.header.addHeader("MyCustomResponseHeader","my value" ) 
+        </groovy> 
+      </response> 
+      <target host="thomas-bayer.com" port="80"/> 
+    </serviceProxy> 
 
 **Q: How to use Cross-origin Resource Sharing**
 
@@ -109,3 +123,14 @@ Try reloading the ressource using the following shortcuts:
 * Firefox: SHIFT + click reload
 * Chrome: SHIFT + F5 or CONTROL + F5
 * IE: CONTROL + F5
+
+**Q: How can I engage an Interceptor only of the Request or Response Flow?
+
+A: See the following proxy definition that only logs requests:
+
+    <serviceProxy port="2000"> 
+      <request> 
+        <log/> 
+      </request> 
+      <target host="thomas-bayer.com" port="80"/> 
+    </serviceProxy> 
