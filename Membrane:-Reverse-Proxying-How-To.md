@@ -1,4 +1,4 @@
-###How to set credentials for Basic Authentication in a Service Proxy ###
+###How to set Credentials for Basic Authentication in a Service Proxy ###
 
     <serviceProxy port="2000">
       <request>
