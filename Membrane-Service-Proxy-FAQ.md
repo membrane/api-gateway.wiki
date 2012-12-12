@@ -124,7 +124,7 @@ Try reloading the ressource using the following shortcuts:
 * Chrome: SHIFT + F5 or CONTROL + F5
 * IE: CONTROL + F5
 
-**Q: How can I engage an Interceptor only of the Request or Response Flow?**
+**Q: How can I engage an Interceptor only for the Request or Response Flow?**
 
 A: See the following proxy definition that only logs requests:
 
