@@ -64,6 +64,25 @@ A: See the list below
 
 A: Yes. 
 
+## Configuration
+
+**Q: How to set a Proxy Server. I tried -Dhttp.proxyHost=proxyhostURL
+-Dhttp.proxyPort=proxyPortNumber but it does not work?**
+
+A: Configure your proxy server in the proxies.xml file as follows:
+
+    <proxies>
+      ...
+      <global>
+        <proxyConfiguration active="true"
+                            authentication="false"
+                            host="127.0.0.1"
+                            port="2000"
+                            password=""
+                            username="" />
+      </global>
+    </proxies>
+
 ## Optimisation
 
 **Q: What time should I use for the Connection Timeout in the HttpClient?**
