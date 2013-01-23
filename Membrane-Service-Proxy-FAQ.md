@@ -66,8 +66,8 @@ A: Yes.
 
 ## Configuration
 
-**Q: How to set a Proxy Server. I tried -Dhttp.proxyHost=proxyhostURL
--Dhttp.proxyPort=proxyPortNumber but it does not work?**
+**Q: How to set a Proxy Server. I tried ___-Dhttp.proxyHost=proxyhostURL
+-Dhttp.proxyPort=proxyPortNumber___ but it does not work?**
 
 A: Configure your proxy server in the proxies.xml file as follows:
 
