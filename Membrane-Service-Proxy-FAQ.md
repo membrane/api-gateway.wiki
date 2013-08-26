@@ -174,15 +174,16 @@ The usual setup where you typically would want to change the exchange's destinat
 
 
 For example:
-`<serviceProxy port="8080">
-  <request>
-    <groovy>
-      exc.destinations.clear()
-      exc.destinations.add("http://myhost:1234/some/path")
-      CONTINUE
-    </groovy>
-  </request>
-</serviceProxy>`
+
+    <serviceProxy port="8080">
+      <request>
+        <groovy>
+          exc.destinations.clear()
+          exc.destinations.add("http://myhost:1234/some/path")
+          CONTINUE
+        </groovy>
+      </request>
+    </serviceProxy>
 
 This is basically the same thing as the <rewriter> interceptor does - except the <rewriter> computes the host and path based on a list of rules configured in proxies.xml.
 
