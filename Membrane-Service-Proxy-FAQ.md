@@ -154,6 +154,7 @@ A: See the following proxy definition that only logs requests:
       <target host="thomas-bayer.com" port="80"/> 
     </serviceProxy> 
 
+## Development
 **Q: How can I change the target destination from my custom interceptor?**
 
 A: In Membrane's language, "target" is a host+port or an URL: It describes where requests are to be forwarded to. The "target" is statically configured in proxies.xml for each serviceProxy.
