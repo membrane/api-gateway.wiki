@@ -153,3 +153,36 @@ A: See the following proxy definition that only logs requests:
       </request> 
       <target host="thomas-bayer.com" port="80"/> 
     </serviceProxy> 
+
+**Q: How can I change the target destination from my custom interceptor?**
+
+A: In Membrane's language, "target" is a host+port or an URL: It describes where requests are to be forwarded to. The "target" is statically configured in proxies.xml for each serviceProxy.
+
+The "destination" property of the Exchange object tracks the exactly this information (=the URL where this Exchange's request is to be forwarded) during the Exchange's flow through the interceptors. The destination property is set during dispatching ("step 2" described below) and may be changed by the interceptors (as does, for example, the <rewriter> interceptor).
+
+(See also http://www.membrane-soa.org/service-proxy-doc/4.0/architecture.htm . Note that there is an error in the graphic: the green "HTTP Server Handler" should be "rule matching".)
+
+
+The usual Membrane setup contains a global interceptor chain (for 3.X versions explicitly in monitor-beans.xml, since 4.X in most cases implicitly in proxies.xml) of
+
+1. ruleMatching - this is where the first serviceProxy (or proxy or soapProxy) is selected, whose filter criteria (port, path, etc.) match the incoming HTTP request.
+1. dispatching - this is where the exchange's destination is set to the selected serviceProxy's target.
+1. userFeature - this is where the selected serviceProxy's interceptor sub-chain is executed. (This is the part where in most cases custom configuration in proxies.xml comes into play.)
+1. httpClient - this is where the request is actually forwarded to the exchange's destination.
+
+The usual setup where you typically would want to change the exchange's destination property is in the serviceProxy's subchain which is executed in step 3.
+
+
+For example:
+
+
+This is basically the same thing as the <rewriter> interceptor does - except the <rewriter> computes the host and path based on a list of rules configured in proxies.xml.
+
+The same can be done within a custom interceptor's handleRequest() implementation in Java.
+
+In this example, the groovy interceptor is the only interceptor in this serviceProxy's interceptor sub-chain. It is therefore the only interceptor executed by the global userFeature interceptor in step 3.
+
+Specifying a target for this <serviceProxy> does not make sense (and can simply be omitted), as the exchange's destination will always be discarded by the groovy interceptor.
+
+
+Specifying more than one destination causes the httpClient (step 4) to fail-over to the second one (then the third one, and so on) if the previous one could not be reached.
