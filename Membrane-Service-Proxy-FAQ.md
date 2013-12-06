@@ -132,7 +132,7 @@ A:
 
 **Q: What is the Same Origin Policy?**
 
-A: A JavaScript served from serverAcan not a communicate with a service hosted on server B. This limitation can be mitijated by ross-origin resource sharing.
+A: A JavaScript served from server Acan not a communicate with a service hosted on server B. This limitation can be migitated by cross-origin resource sharing.
 
 **Q: Why doesn't Membrane show a request in the Web.Admin.Console after loading an URL?**
 
