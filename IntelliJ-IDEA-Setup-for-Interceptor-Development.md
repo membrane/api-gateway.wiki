@@ -1,7 +1,9 @@
 This is one possible way of setting up IntelliJ IDEA to develop and test your own custom [interceptor](Interceptors). Feel free to replace it with another howto if you know of a better way.
 
+I have used the 3.5 branch at the time, it is probably the same for the version 4.
+
 Prerequisites: 
-* IntelliJ IDEA (I did it with version 11.1.3 ultimate, according to the [features page](http://www.jetbrains.com/idea/features/index.html) it probably works with the community version too.
+* IntelliJ IDEA (I did it with version 11, 12 and 13 ultimate, but according to the [features page](http://www.jetbrains.com/idea/features/index.html) it probably works with the community version too.
 * Apache Maven (2, 3)
 * Basic knowledge for these technologies.
 
@@ -26,7 +28,7 @@ Add this maven dependency (update version number in case this howto is outdated)
         <dependency>
             <groupId>com.predic8</groupId>
             <artifactId>membrane-esb-core</artifactId>
-            <version>3.5.3</version>
+            <version>3.5.8</version>
             <scope>provided</scope>
         </dependency>
 
@@ -60,9 +62,10 @@ This should compile now. You could now mvn install to get a jar of your intercep
 
 # Get or build the membrane-esb war
 
-You can get the latest sources from [github](https://github.com/membrane/service-proxy) and build the war yourself. That's what I did.
+It looks like there is a war ready made for you: http://repository.membrane-soa.org/content/groups/public/com/predic8
 
-You can download the membrane-esb software from http://membrane-soa.org/downloads/ (current version is 3.5.3 as of now) but it doesn't include a war. (TODO someone explain how to get it without building it?)
+To build one yourself:
+You can get the latest sources from [github](https://github.com/membrane/service-proxy) and build the war yourself.
 
 To build the war from the checked out sources go to the folder and build with maven:
 
@@ -71,7 +74,8 @@ To build the war from the checked out sources go to the folder and build with ma
 
 Then in var/target you find the membrane-esb-war-3.5.4-SNAPSHOT.war
 
-Extract the war to a folder on your disk (rename it to .zip, or directly extract with 7zip). I extracted it to c:\tmp\membrane-esb-war-3.5.4-SNAPSHOT and it contains the folders META-INF and WEB-INF. Go to the folder WEB-INF. Unless you use [Annotation-based Spring](Annotation Based Spring) add your interceptor to monitor-beans.xml: 
+
+Extract the war to a folder on your disk (rename it to .zip, or directly extract with 7zip). I extracted it to c:\tmp\membrane-esb-war-3.5.8 and it contains the folders META-INF and WEB-INF. Go to the folder WEB-INF. Unless you use [Annotation-based Spring](Annotation Based Spring) add your interceptor to monitor-beans.xml: 
 
     <spring:bean id="myInterceptor" class="org.mycompany.membraneesb.myinterceptor.MyInterceptor" />
 
@@ -86,7 +90,7 @@ The folder WEB-INF/lib contains the dependencies for membrane-esb. The folder WE
 
 # Back to IDEA
 
-Configure _File, Project Structure, Modules_ your module in the _Paths_ tab for the _Compiler output_ to use the _Output path_: c:\tmp\membrane-esb-war-3.5.4-SNAPSHOT\WEB-INF\classes
+Configure _File, Project Structure, Modules_ your module in the _Paths_ tab for the _Compiler output_ to use the _Output path_: c:\tmp\membrane-esb-war-3.5.8\WEB-INF\classes
 
 If you're using a maven multi-module project (as I do) then you need to configure ALL modules to compile to that path, directly. It is not enough to tell on the _File, Project Structure, Project_ page to use that as the _Project compiler output_ path because each module would compile to a subfolder. Also, because the compilation of each module first clears the output path and thus wipes out the classes of the others, you need to configure _Settings, Compiler_, and remove the checkbox "Clear output directory on rebuild". 
 
@@ -106,7 +110,7 @@ Make sure compiling actually fills the folder with your class files. If you make
 Edit etc/jetty.xml to modify the jetty.port variable (there is just one). I changed my port to 8888, but you can also keep the default if it's free for sure.
 
 Go back to IDEA and set up a new runconfig for "Jetty Server", local (not remote). Name it "MyInterceptor", click "Configure ..." and select the "Jetty Home" path (for me that is c:\Program Files (x86)\jetty-distribution-8.1.7.v20120910). Keep the default checkboxes (what is on and what not) unless you know better. At the checkbox "Start browser" you may again have to change the port number. 
-In the tab "Deployment" add an new one, and choose the folder where you have placed membrane-esb (c:\tmp\membrane-esb-war-3.5.4-SNAPSHOT). Activate the checkbox "Use custom context root" with value "/".
+In the tab "Deployment" add an new one, and choose the folder where you have placed membrane-esb (c:\tmp\membrane-esb-war-3.5.8). Activate the checkbox "Use custom context root" with value "/".
 
 I believe that's all.
 
