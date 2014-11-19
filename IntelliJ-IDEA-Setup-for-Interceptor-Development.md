@@ -62,18 +62,25 @@ This should compile now. You could now mvn install to get a jar of your intercep
 
 # Get or build the membrane-esb war
 
-It looks like there is a war ready made for you: http://repository.membrane-soa.org/content/groups/public/com/predic8
+Some versions have a war ready made for you: http://repository.membrane-soa.org/content/groups/public/com/predic8 there is one for 3.5.8, but not for recent 4.x versions atm.
 
 To build one yourself:
 You can get the latest sources from [github](https://github.com/membrane/service-proxy) and build the war yourself.
 
 To build the war from the checked out sources go to the folder and build with maven:
 
-    cd /my/path/to/service-proxy
+    cd /some/path
+    git clone https://github.com/membrane/service-proxy.git
+    cd service-proxy
     mvn install -Dmaven.test.skip=true
 
-Then in var/target you find the membrane-esb-war-3.5.8.war
+If you're using JDK8, that won't work as of now. The error reads: Detected JDK Version: 1.8.0-20 is not in the allowed range [1.7,1.8).
+Install a JDK7 as a secondary JDK, and run (for Windows, adapt as needed):
 
+    path=C:\Program Files\Java\jdk1.7.0_67\bin;%PATH%
+    set JAVA_HOME="C:\Program Files\Java\jdk1.7.0_67"
+
+Then in war/target you find the war, eg membrane-esb-war-3.5.8.war or service-proxy-war-4.0.18-SNAPSHOT.war
 
 Extract the war to a folder on your disk (rename it to .zip, or directly extract with 7zip). I extracted it to c:\tmp\membrane-esb-war-3.5.8 and it contains the folders META-INF and WEB-INF. Go to the folder WEB-INF. Unless you use [Annotation-based Spring](Annotation Based Spring) add your interceptor to monitor-beans.xml: 
 
