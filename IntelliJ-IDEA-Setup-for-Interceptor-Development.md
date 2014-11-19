@@ -3,7 +3,7 @@ This is one possible way of setting up IntelliJ IDEA to develop and test your ow
 I have used the 3.5 branch at the time, it is probably the same for the version 4.
 
 Prerequisites: 
-* IntelliJ IDEA (I did it with version 11, 12 and 13 ultimate, but according to the [features page](http://www.jetbrains.com/idea/features/index.html) it probably works with the community version too.
+* IntelliJ IDEA (I did it with version 11, 12 and 13) and you need Ultimate for the Jetty integration
 * Apache Maven (2, 3)
 * Basic knowledge for these technologies.
 
@@ -103,16 +103,18 @@ Make sure compiling actually fills the folder with your class files. If you make
 
 (I assume that Tomcat and others would work too.)
 
-(This step is similar to the one explained at https://wiki.kuali.org/display/STUDENTDOC/Deploy+to+local+Jetty+server+from+within+IntelliJ you may find those screenshots helpful.)
-
 [Download jetty ](http://www.eclipse.org/jetty/downloads.php) (I chose version 8.1.7) and extract it on your harddisk (I put it in C:\Program Files (x86)\jetty-distribution-8.1.7.v20120910).
 
 Edit etc/jetty.xml to modify the jetty.port variable (there is just one). I changed my port to 8888, but you can also keep the default if it's free for sure.
 
-Go back to IDEA and set up a new runconfig for "Jetty Server", local (not remote). Name it "MyInterceptor", click "Configure ..." and select the "Jetty Home" path (for me that is c:\Program Files (x86)\jetty-distribution-8.1.7.v20120910). Keep the default checkboxes (what is on and what not) unless you know better. At the checkbox "Start browser" you may again have to change the port number. 
-In the tab "Deployment" add an new one, and choose the folder where you have placed membrane-esb (c:\tmp\membrane-esb-war-3.5.8). Activate the checkbox "Use custom context root" with value "/".
+Go back to IDEA and set up a new runconfig for "Jetty Server" here is a screenshot http://stackoverflow.com/questions/15654476/how-can-i-start-jetty-from-intellij-on-windows
+
+Choose local (not remote). Name it "MyInterceptor", click "Configure ..." and select the "Jetty Home" path (for me that is c:\Program Files (x86)\jetty-distribution-8.1.7.v20120910). Keep the default checkboxes (what is on and what not) unless you know better. At the checkbox "Start browser" you may again have to change the port number. 
+In the tab "Deployment" add a new one, and choose the folder where you have placed membrane-esb (c:\tmp\membrane-esb-war-3.5.8). Activate the checkbox "Use custom context root" with value "/".
 
 I believe that's all.
+
+If you don't have Jetty as an option then go to File, Other Settings, Configure Plugins, Next, Next, then choose Jetty, then go to the end.
 
 # Running it
 
