@@ -1,8 +1,11 @@
 You can use auto-wiring for your spring services, including your custom serviceProxy interceptors. This is not membrane-specific, it's standard spring functionality.
 
-To do so just modify the _monitor-beans.xml_ file. The _&lt;spring:beans&gt;_ tag needs the following additional attributes:
+To do so just modify the _monitor-beans.xml_ file. The _&lt;spring:beans&gt;_ tag needs the following additional attribute:
 
     xmlns:context="http://www.springframework.org/schema/context"
+
+And in `xsi:schemaLocation` you need to append:
+
     http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd
 
 Then add these tags:
