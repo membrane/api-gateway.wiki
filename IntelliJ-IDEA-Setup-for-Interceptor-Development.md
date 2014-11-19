@@ -72,7 +72,7 @@ To build the war from the checked out sources go to the folder and build with ma
     cd /my/path/to/service-proxy
     mvn install -Dmaven.test.skip=true
 
-Then in var/target you find the membrane-esb-war-3.5.4-SNAPSHOT.war
+Then in var/target you find the membrane-esb-war-3.5.8.war
 
 
 Extract the war to a folder on your disk (rename it to .zip, or directly extract with 7zip). I extracted it to c:\tmp\membrane-esb-war-3.5.8 and it contains the folders META-INF and WEB-INF. Go to the folder WEB-INF. Unless you use [Annotation-based Spring](Annotation Based Spring) add your interceptor to monitor-beans.xml: 
