@@ -157,4 +157,4 @@ In your root pom.xml paste this profile:
     </profiles>
 
 Make sure to only copy those jars that are not membrane-esb dependencies already. For example my project uses spring too, and I only copy those spring libraries that membrane-esb doesn't have already. (Also, even though membrane still uses spring 3.0.2, it plays nicely with my spring-jdbc-3.1.1.RELEASE.jar and spring-tx-3.1.1.RELEASE.jar so far.)
-For maven multi-module projects you have to check each module's target/lib folder.
+For maven multi-module projects you have to check each module's target/lib folder. Or else create one module called _runtime_ with packaging type pom and include the other modules. Then run just that with qa profile install and get all the jars from its target/lib folder.
