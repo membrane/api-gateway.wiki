@@ -27,7 +27,7 @@ All of the criteria have to match the request. If one criteria does not match Me
 
 
 
-**Q: Can one *&lt;serviceProxy&gt;* route Requests to more then one Service?**
+**Q: Can one *&lt;serviceProxy&gt;* route Requests to more than one Service?**
 
 A: Yes.
 
@@ -132,12 +132,12 @@ A:
 
 **Q: What is the Same Origin Policy?**
 
-A: A JavaScript served from server Acan not a communicate with a service hosted on server B. This limitation can be migitated by cross-origin resource sharing.
+A: A JavaScript served from server A can not a communicate with a service hosted on server B. This limitation can be migitated by cross-origin resource sharing.
 
 **Q: Why doesn't Membrane show a request in the Web.Admin.Console after loading an URL?**
 
-A: It is possible that your browser has already cached the ressource.
-Try reloading the ressource using the following shortcuts:
+A: It is possible that your browser has already cached the resource.
+Try reloading the resource using the following shortcuts:
 * Safari: ALT + click reload or CMD + SHIFT + R while using a mac
 * Firefox: SHIFT + click reload
 * Chrome: SHIFT + F5 or CONTROL + F5
